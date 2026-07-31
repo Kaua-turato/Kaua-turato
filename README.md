@@ -19,13 +19,13 @@ Welcome to my GitHub profile!
 ---
 
 ### 📌 About Me
-- 🏫 **Student:** Technical Course in Systems Development at Etec VAV (1st year).
-- 🚀 **Current Focus:** Building a strong foundation in programming logic and web development.
-- 🌱 **Learning:** Algorithms, data structures, and hands-on software development.
+-  **Student:** Technical Course in Systems Development at Etec VAV (1st year).
+-  **Current Focus:** Building a strong foundation in programming logic and web development.
+-  **Learning:** Algorithms, data structures, and hands-on software development.
 
 ### 🎯 Goals for this School Semester
-- 🗃️ **Master SQL:** Understand database concepts and learn SQL syntax.
-- 🐍 **Level up in Python:** Improve my coding skills and logic in Python.
-- 🤖 **First Arduino Project:** Build my first hands-on hardware project using Arduino.
-- 🤝 **Git & GitHub Best Practices:** Learn effective code versioning and collaboration workflows.
-- 🚀 **Preparation for 2nd Year:** Strengthen my programming fundamentals to be ready for the next year.
+-  **Master SQL:** Understand database concepts and learn SQL syntax.
+-  **Level up in Python:** Improve my coding skills and logic in Python.
+-  **First Arduino Project:** Build my first hands-on hardware project using Arduino.
+-  **Git & GitHub Best Practices:** Learn effective code versioning and collaboration workflows.
+-  **Preparation for 2nd Year:** Strengthen my programming fundamentals to be ready for the next year.
